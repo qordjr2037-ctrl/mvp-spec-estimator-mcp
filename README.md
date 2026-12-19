@@ -1,5 +1,7 @@
 # MVP Spec & Software Scope Estimator MCP (`mvp-spec-estimator-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-qordjr2037-ctrl-mvp-spec-estimator-mcp-b3d531b3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-qordjr2037-ctrl-mvp-spec-estimator-mcp-b3d531b3)
+
 [![mvp-spec-estimator-mcp MCP server](https://glama.ai/mcp/servers/qordjr2037-ctrl/mvp-spec-estimator-mcp/badges/score.svg)](https://glama.ai/mcp/servers/qordjr2037-ctrl/mvp-spec-estimator-mcp)
 
 An **offline, zero-dependency MCP server** and **free browser tool** that estimates MVP software scope, generates engineering-ready PRDs, and audits scope creep for Next.js, Rails, Laravel, and Django web apps.
