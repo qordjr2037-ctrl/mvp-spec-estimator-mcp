@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qordjr2037-ctrl/mvp-spec-estimator-mcp",
+  "title": "MVP Spec & Software Scope Estimator MCP",
+  "description": "Offline MVP scope estimator, PRD technical spec generator, and scope-creep auditor for web apps.",
+  "repository": {
+    "url": "https://github.com/qordjr2037-ctrl/mvp-spec-estimator-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/qordjr2037-ctrl/mvp-spec-estimator-mcp/releases/download/v0.1.0/mvp-spec-estimator-mcp-0.1.0.mcpb",
+      "fileSha256": "357e482c3fdce0caf914661e2c4b25052787bc3810dde438f0e38424db7f6aec",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
